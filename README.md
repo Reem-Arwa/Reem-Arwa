@@ -83,9 +83,9 @@
 
 <div align="center">
 
-![Reem's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ReemArwa&show_icons=true&theme=rose_pine&hide_border=true&title_color=FF85A1&icon_color=FFB3C6&text_color=c9d1d9&bg_color=0d1117)
+![Reem's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Reem-Arwa&show_icons=true&theme=rose_pine&hide_border=true&title_color=FF85A1&icon_color=FFB3C6&text_color=c9d1d9&bg_color=0d1117)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ReemArwa&layout=compact&theme=rose_pine&hide_border=true&title_color=FF85A1&text_color=c9d1d9&bg_color=0d1117)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Reem-Arwa&layout=compact&theme=rose_pine&hide_border=true&title_color=FF85A1&text_color=c9d1d9&bg_color=0d1117)
 
 </div>
 
@@ -95,7 +95,7 @@
 
 ### 🌸 *"Life is short, make it sweet!"* 🌸
 
-![Visitor Count](https://komarev.com/ghpvc/?username=ReemArwa&color=FF85A1&style=for-the-badge&label=Visitors+💕)
+![Visitor Count](https://komarev.com/ghpvc/?username=Reem-Arwa&color=FF85A1&style=for-the-badge&label=Visitors+💕)
 
 ```
 Thanks for visiting! Come back soon 🎀✨
